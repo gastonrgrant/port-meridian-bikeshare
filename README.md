@@ -1,6 +1,6 @@
 # Port Meridian Bikeshare
 
-**Dashboard:** public URL is added here after Streamlit Community Cloud is connected. Until then, run it locally at http://localhost:8501.
+**Dashboard:** https://port-meridian-bikeshare-bweocncw2s2fcu5ftevvep.streamlit.app
 
 Port Meridian's bike-share operations team watches trips as they end. Dispatchers need to see which neighborhoods are busy, how long each kind of bike is out, and which docks are emptying faster than their own recent pace, the way a train arrival clears a station. This pipeline is that view.
 
